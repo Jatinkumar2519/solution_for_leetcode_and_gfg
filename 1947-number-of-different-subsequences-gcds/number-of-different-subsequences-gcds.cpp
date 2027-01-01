@@ -11,6 +11,7 @@ public:
             for (int num = g; num <= maxV; num += g) {
                 if (myset.find(num) != myset.end()) {
                     gcd = __gcd(gcd, num);
+                    if(gcd == g) break;
                 }
             }
 
